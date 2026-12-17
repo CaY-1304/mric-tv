@@ -51,4 +51,4 @@ Refais les étapes 3 et 4 : la nouvelle version remplace l'ancienne et garde tes
 | « Connexion impossible » | Vérifie l'adresse du serveur, port compris (`:8080` par exemple), puis l'identifiant et le mot de passe. |
 | « Appli non installée » | Vérifie que la TV est sous Android 8 ou plus récent et qu'il reste de la place. |
 | Play Protect affiche un avertissement | L'app ne vient pas du Play Store. Si tu fais confiance à la personne qui t'a envoyé ce lien, tu peux continuer. |
-| Des chaînes ou des films manquent | Active les autres pays avec les pastilles en haut de l'écran. |
+| Des chaînes ou des films manquent | Va dans **Paramètres → Pays affichés** et active les autres pays. |
